@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "timezone": "Europe/Rome",
  "events": [
   {
@@ -19,544 +19,6 @@
    },
    "note": "Iscrizioni chiuse il 14 ottobre. Utile da seguire per la prossima edizione.",
    "url": "https://sistemapenale.it/it/corso-di-perfezionamento/corso-di-perfezionamento-in-intelligenza-artificiale-giustizia-e-responsabilita-penale?out=print"
-  },
-  {
-   "id": "reinvent",
-   "title": "AWS re:Invent 2026",
-   "org": "Amazon Web Services · Las Vegas",
-   "type": "conf",
-   "category": "Sviluppo & ingegneria",
-   "remote": false,
-   "place": "Las Vegas, Nevada",
-   "cost": "paid",
-   "costLabel": "A pagamento",
-   "description": "Conferenza annuale AWS con molte sessioni su AI, formazione e certificazioni per team cloud.",
-   "allDay": {
-    "start": "2026-11-30",
-    "end": "2026-12-04"
-   },
-   "url": "https://blog.ai4.io/?p=16828"
-  },
-  {
-   "id": "csharpcorner-ai-agents-conference-2026",
-   "title": "AI Agents Conference 2026",
-   "org": "C# Corner · Online",
-   "type": "online",
-   "category": "Agenti & automazione",
-   "remote": true,
-   "place": "Online",
-   "cost": "unknown",
-   "costLabel": "Costo non indicato",
-   "description": "Quattro giorni di conferenza virtuale dedicata agli agenti AI: keynote, sessioni da 30 minuti, demo dal vivo e Q&A con il pubblico. È trasmessa in diretta e registrata.",
-   "sessions": [
-    {
-     "start": "2026-11-30T13:00:00+01:00",
-     "end": "2026-11-30T19:30:00+01:00"
-    },
-    {
-     "start": "2026-12-01T13:00:00+01:00",
-     "end": "2026-12-01T19:30:00+01:00"
-    },
-    {
-     "start": "2026-12-02T13:00:00+01:00",
-     "end": "2026-12-02T20:00:00+01:00"
-    },
-    {
-     "start": "2026-12-03T13:00:00+01:00",
-     "end": "2026-12-03T19:30:00+01:00"
-    }
-   ],
-   "note": "Orari ufficiali 7:00-13:30 EST (il 2 dicembre fino alle 14:00). Per iscriversi serve un account C# Corner. Diretta anche su youtube.com/@csharpdottv.",
-   "url": "https://www.c-sharpcorner.com/events/ai-agent-conference-2026"
-  },
-  {
-   "id": "rivlig-creaimpresa",
-   "title": "Crea impresa con l'AI: dall'idea al mercato",
-   "org": "Camera di Commercio Riviere di Liguria · Sportello Nuove Imprese",
-   "type": "webinar",
-   "category": "Business & strategia",
-   "remote": true,
-   "place": "Online",
-   "cost": "free",
-   "costLabel": "Gratuito",
-   "description": "Ciclo di webinar per aspiranti imprenditori: mappare il mercato, validare le ipotesi con strumenti AI, arrivare ai primi clienti. Si può seguire anche un solo incontro.",
-   "sessions": [
-    {
-     "start": "2026-11-30T17:00:00+01:00",
-     "end": "2026-11-30T19:00:00+01:00"
-    },
-    {
-     "start": "2026-12-02T17:00:00+01:00",
-     "end": "2026-12-02T19:00:00+01:00"
-    }
-   ],
-   "note": "Iscrizione dalla pagina della Camera di Commercio o a orientamento.lavoro@rivlig.camcom.it.",
-   "url": "https://www.riviera24.it/2026/11/intelligenza-artificiale-in-azienda-quattro-webinar-gratuiti-della-camera-di-commercio-riviere-di-liguria-983350"
-  },
-  {
-   "id": "carcano-grande-gioco-ai",
-   "title": "Il grande gioco dell'AI: storie di intelligenze umane e artificiali",
-   "org": "Teatro Carcano – rassegna Follow the Monday (Paolo Colombo e Sergio Amati)",
-   "type": "presenza",
-   "category": "Scuola & società",
-   "remote": false,
-   "place": "Milano, Teatro Carcano, corso di Porta Romana 63",
-   "cost": "paid",
-   "costLabel": "A pagamento",
-   "description": "Uno spettacolo di history telling costruito come un videogioco a livelli. Ripercorre la storia dell'intelligenza artificiale da Turing a Deep Blue, con un'IA in scena, musica e video.",
-   "sessions": [
-    {
-     "start": "2026-11-30T20:30:00+01:00",
-     "end": "2026-11-30T22:30:00+01:00"
-    }
-   ],
-   "note": "Stasera. La pagina conferma data e inizio alle 20:30 e rimanda ai biglietti Happyticket, ma non indica il prezzo. La fine alle 22:30 viene da un'agenda di terzi (substack Agenda dell'Innovazione). Pagina verificata: mentelocale.it, non quella del teatro.",
-   "url": "https://www.mentelocale.it/milano/129756-follow-the-monday-history-telling-il-grande-gioco-dell-ai-storie-di-intelligenze-umane-e-artificiali.htm"
-  },
-  {
-   "id": "aiai-generative-ai-summit-london-2026",
-   "title": "Generative AI Summit London 2026",
-   "org": "AI Accelerator Institute (AIAI) · Londra",
-   "type": "conf",
-   "category": "AI generativa & prompt",
-   "remote": true,
-   "place": "Londra, Regno Unito + Online",
-   "cost": "paid",
-   "costLabel": "Da £ 299 (pass OnDemand)",
-   "description": "Giornata di summit con quattro percorsi in parallelo (Generative AI, Agentic AI, Chief AI Officer e Computer Vision). Al centro: portare in produzione agenti e applicazioni generative, governance e ritorno sugli investimenti.",
-   "allDay": {
-    "start": "2026-12-01",
-    "end": "2026-12-01"
-   },
-   "note": "Agenda dalle 08:00 (sessioni dalle 08:55) all'happy hour delle 17:00, ora locale di Londra (10:00-18:00 a Roma). Fuso orario non esplicitato sulla pagina. C'è un'opzione 'Watch virtually': OnDemand Pass £ 299, membership £ 399. Il prezzo del biglietto in presenza non è indicato.",
-   "url": "https://world.aiacceleratorinstitute.com/location/london/"
-  },
-  {
-   "id": "it4lia-manifattura-napoli",
-   "title": "L'Intelligenza Artificiale per le Imprese Manifatturiere: primi passi verso l'adozione in azienda",
-   "org": "IT4LIA AI Factory",
-   "type": "presenza",
-   "category": "AI nei settori",
-   "remote": false,
-   "place": "Napoli, Unione Industriali, Piazza dei Martiri 58",
-   "cost": "unknown",
-   "costLabel": "Costo non indicato",
-   "description": "Corso in presenza per PMI manifatturiere senza competenze tecniche. Presenta casi d'uso dell'IA, un percorso di adozione in quattro fasi con workshop pratico e il quadro normativo (AI Act, AI Omnibus, legge italiana).",
-   "allDay": {
-    "start": "2026-12-01",
-    "end": "2026-12-01"
-   },
-   "note": "La pagina non pubblica l'orario, quindi l'evento è segnato come giornata intera. Conviene portare un laptop. Si riceve un attestato di partecipazione.",
-   "url": "https://it4lia-aifactory.eu/it/course/lintelligenza-artificiale-per-le-imprese-manifatturiere-primi-passi-verso-ladozione-in-azienda-2/"
-  },
-  {
-   "id": "osservatori-startup-ai",
-   "title": "Startup & AI Thinking: l'Open Innovation cambia pelle",
-   "org": "Osservatori Digital Innovation · Politecnico di Milano",
-   "type": "conf",
-   "category": "Business & strategia",
-   "remote": true,
-   "place": "Aula de Carli, via Durando 10, Milano · anche in streaming",
-   "cost": "free",
-   "costLabel": "Gratuito",
-   "description": "Convegno di presentazione della ricerca dell'Osservatorio: investimenti digitali per il 2027 e il peso dell'AI nei modelli di business e nell'open innovation.",
-   "sessions": [
-    {
-     "start": "2026-12-01T09:30:00+01:00",
-     "end": "2026-12-01T13:30:00+01:00"
-    }
-   ],
-   "url": "https://www.osservatori.net/convegno/startup-thinking/convegno-osservatorio-startup-thinking/"
-  },
-  {
-   "id": "fbk-agrifoodtef-edge-ai",
-   "title": "Beyond the Demo: Benchmarking and Validating AI Solutions for Real-World Agriculture",
-   "org": "FBK – Fondazione Bruno Kessler (agrifoodTEF)",
-   "type": "webinar",
-   "category": "AI nei settori",
-   "remote": true,
-   "place": "Online",
-   "cost": "unknown",
-   "costLabel": "Costo non indicato",
-   "description": "Webinar in inglese su come FBK aiuta startup e PMI agritech a testare e validare soluzioni di edge AI in condizioni reali di campo, in frutteti, vigneti e prati.",
-   "sessions": [
-    {
-     "start": "2026-12-01T11:00:00+01:00",
-     "end": "2026-12-01T12:00:00+01:00"
-    }
-   ],
-   "note": "La pagina indica 11:00-12:00 senza fuso orario. Il link al calendario ha un orario di fine incoerente. Ci si iscrive con il modulo agrifoodTEF e l'evento sarà registrato.",
-   "url": "https://www.fbk.eu/en/event/39250/beyond-the-demo-benchmarking-and-validating-ai-solutions-for-real-world-agriculture"
-  },
-  {
-   "id": "padova-dati",
-   "title": "Dati alla mano: AI, automazione e analisi dei dati per l'impresa",
-   "org": "Punto Impresa Digitale · Camera di Commercio di Padova",
-   "type": "webinar",
-   "category": "Business & strategia",
-   "remote": true,
-   "place": "Online",
-   "cost": "unknown",
-   "costLabel": "Costo non indicato",
-   "description": "Ultimi due incontri del ciclo: analisi dei dati e digitalizzazione (1 dicembre), casi concreti di automazione con l'AI (15 dicembre).",
-   "sessions": [
-    {
-     "start": "2026-12-01T12:00:00+01:00",
-     "end": "2026-12-01T13:00:00+01:00"
-    },
-    {
-     "start": "2026-12-15T12:00:00+01:00",
-     "end": "2026-12-15T13:00:00+01:00"
-    }
-   ],
-   "url": "https://www.puntoimpresadigitale.camcom.it/eventipid/dati-alla-mano-ai-automazione-strumenti-digitali-limpresa"
-  },
-  {
-   "id": "fbk-capire",
-   "title": "CAPIRE · AI literacy per la Pubblica Amministrazione (2ª edizione)",
-   "org": "Fondazione Bruno Kessler",
-   "type": "online",
-   "category": "Regole, etica & sicurezza",
-   "remote": true,
-   "place": "Online (Google Meet)",
-   "cost": "free",
-   "costLabel": "Gratuito",
-   "description": "Corso base gratuito in italiano: come funziona l'AI, potenzialità e limiti, quadro dell'AI Act e workshop su casi d'uso della PA, con ricercatori FBK.",
-   "sessions": [
-    {
-     "start": "2026-12-01T14:30:00+01:00",
-     "end": "2026-12-01T15:30:00+01:00"
-    },
-    {
-     "start": "2026-12-03T14:30:00+01:00",
-     "end": "2026-12-03T15:30:00+01:00"
-    }
-   ],
-   "note": "Le lezioni non vengono registrate; l'attestato richiede almeno 6 lezioni su 8. L'edizione si assegna per sorteggio.",
-   "url": "https://www.fbk.eu/wp-content/uploads/2026/08/Locandina_CAPIRE_2026_calendario-rev.pdf"
-  },
-  {
-   "id": "confesercenti-ar-ai-roi",
-   "title": "AI: strumenti operativi e ritorno economico nell'attuale contesto socio finanziario",
-   "org": "Confesercenti Arezzo",
-   "type": "webinar",
-   "category": "Business & strategia",
-   "remote": true,
-   "place": "Online (Google Meet)",
-   "cost": "free",
-   "costLabel": "Gratuito (riservato agli associati)",
-   "description": "Un webinar pratico per le piccole imprese su quali strumenti di AI usare e come misurarne il ritorno economico.",
-   "sessions": [
-    {
-     "start": "2026-12-01T14:30:00+01:00",
-     "end": "2026-12-01T16:00:00+01:00"
-    }
-   ],
-   "note": "È gratuito solo per gli associati Confesercenti. La piattaforma si deduce dal link di partecipazione.",
-   "url": "https://www.confesercenti.ar.it/webinar-gratuito-ai-strumenti-operativi-e-ritorno-economico-nellattuale-contesto-socio-finanziario/"
-  },
-  {
-   "id": "torino-agenti-ia-webinar",
-   "title": "Agenti IA per far crescere il tuo business – webinar introduttivo",
-   "org": "PID Camera di commercio di Torino",
-   "type": "webinar",
-   "category": "Agenti & automazione",
-   "remote": true,
-   "place": "Online",
-   "cost": "free",
-   "costLabel": "Gratuito",
-   "description": "È il secondo webinar introduttivo del percorso per MPMI torinesi: insegna a usare gli agenti IA per individuare opportunità commerciali, analizzare i mercati e trovare potenziali clienti. Serve anche per candidarsi al percorso specialistico.",
-   "sessions": [
-    {
-     "start": "2026-12-01T15:00:00+01:00",
-     "end": "2026-12-01T17:00:00+01:00"
-    }
-   ],
-   "note": "Il percorso è gratuito. Le candidature per il percorso specialistico (30 imprese, con SELFI 4.0 compilato nel 2026) chiudono il 15/12. I webinar specialistici del 14 e 21 gennaio sono riservati alle imprese selezionate: la pagina scrive 2026, ma probabilmente intende 2027.",
-   "url": "https://www.to.camcom.it/agenti-ia"
-  },
-  {
-   "id": "international-ai-summit-26-brussels",
-   "title": "The International AI Summit 26 – AI in a Multipolar World",
-   "org": "Forum Global · Bruxelles",
-   "type": "conf",
-   "category": "Regole, etica & sicurezza",
-   "remote": true,
-   "place": "Bruxelles, Belgio + Online",
-   "cost": "mixed",
-   "costLabel": "Gratis online · a pagamento in presenza (€ 180 standard, € 130 ridotto)",
-   "description": "Una giornata a Bruxelles su sovranità digitale, scala e cooperazione internazionale sull'AI, con un occhio alla politica europea. In presenza e in diretta streaming.",
-   "sessions": [
-    {
-     "start": "2026-12-02T09:00:00+01:00",
-     "end": "2026-12-02T18:20:00+01:00"
-    }
-   ],
-   "note": "Prezzi IVA belga esclusa. Ingresso gratuito in presenza per istituzioni UE, governi e giornalisti accreditati. Programma soggetto a modifiche.",
-   "url": "https://global-aiconference.com/"
-  },
-  {
-   "id": "innovio-42001",
-   "title": "AI Act e ISO 42001: come governare l'AI in azienda",
-   "org": "Innovio",
-   "type": "webinar",
-   "category": "Regole, etica & sicurezza",
-   "remote": true,
-   "place": "Online",
-   "cost": "free",
-   "costLabel": "Gratuito",
-   "description": "Cosa chiede l'AI Act anche a chi usa l'AI (non solo a chi la sviluppa) e come la norma ISO/IEC 42001 aiuta a mettersi in regola, con un caso reale.",
-   "sessions": [
-    {
-     "start": "2026-12-02T11:00:00+01:00",
-     "end": "2026-12-02T12:00:00+01:00"
-    }
-   ],
-   "url": "https://www.innoviogroup.com/risorse/software-di-processo/webinar/ai-act-iso-42001"
-  },
-  {
-   "id": "bergamo-openday-ai",
-   "title": "Open Day – Utilizzare l'Intelligenza Artificiale per dare slancio al tuo business",
-   "org": "Bergamo Sviluppo (Camera di Commercio di Bergamo)",
-   "type": "webinar",
-   "category": "Business & strategia",
-   "remote": true,
-   "place": "Online",
-   "cost": "unknown",
-   "costLabel": "Costo non indicato",
-   "description": "Open day online per aspiranti imprenditori e nuove imprese, dedicato all'uso dell'intelligenza artificiale per avviare e sviluppare il proprio business.",
-   "sessions": [
-    {
-     "start": "2026-12-02T14:30:00+01:00",
-     "end": "2026-12-02T18:30:00+01:00"
-    }
-   ],
-   "note": "Data e orario vengono dal calendario di Bergamo Sviluppo. Non sono riuscito ad aprire la pagina di dettaglio, quindi il costo non è verificato. In un'edizione precedente analoga era gratuito per gli aspiranti imprenditori.",
-   "url": "https://bergamosviluppo.it/sito/lista-eventi/eventi/open-day-utilizzare-l-intelligenza-artificiale-per-dare-slancio-al-tuo-business.html"
-  },
-  {
-   "id": "mma-2027",
-   "title": "AI for Marketers: what took hold in 2026 and what to build toward in 2027",
-   "org": "MMA Global · con Monks",
-   "type": "webinar",
-   "category": "Marketing & comunicazione",
-   "remote": true,
-   "place": "Online (in inglese)",
-   "cost": "unknown",
-   "costLabel": "Costo non indicato",
-   "description": "Bilancio dell'anno dell'AI nel marketing e priorità per il 2027, con i responsabili AI e dati di Monks.",
-   "sessions": [
-    {
-     "start": "2026-12-02T18:30:00+01:00",
-     "end": "2026-12-02T19:15:00+01:00"
-    }
-   ],
-   "note": "Orario originale 12:30 EST, qui convertito in ora di Roma.",
-   "url": "https://mmaglobal.com/pt-br/webinars/ai-marketers-what-took-hold-2026-and-what-build-toward-2027"
-  },
-  {
-   "id": "redhat-connect-milano-2026",
-   "title": "Red Hat Summit: Connect 2026 Milano",
-   "org": "Red Hat",
-   "type": "conf",
-   "category": "Sviluppo & ingegneria",
-   "remote": false,
-   "place": "Milano, Allianz MiCo, Gate 2, viale Eginardo",
-   "cost": "unknown",
-   "costLabel": "Costo non indicato",
-   "description": "Una giornata su AI, sicurezza e infrastruttura: keynote, casi di clienti italiani e sessioni su AI Factory con NVIDIA, OpenShift AI, agenti e AI privata in azienda.",
-   "sessions": [
-    {
-     "start": "2026-12-03T09:00:00+01:00",
-     "end": "2026-12-03T17:00:00+01:00"
-    }
-   ],
-   "note": "Registrazione richiesta. L'AI è uno dei filoni principali, non l'unico.",
-   "url": "https://www.redhat.com/it/summit/connect/emea/milan-2026"
-  },
-  {
-   "id": "osservatori-cx",
-   "title": "La sfida strategica della Customer Experience: oltre l'AI ready-to-use",
-   "org": "Osservatori Digital Innovation · Politecnico di Milano",
-   "type": "conf",
-   "category": "Marketing & comunicazione",
-   "remote": true,
-   "place": "Aula de Carli, Milano · mattina anche in streaming",
-   "cost": "free",
-   "costLabel": "Gratuito",
-   "description": "Risultati dell'Osservatorio Omnichannel Customer Experience: maturità omnicanale delle aziende, AI agentica e AI nel servizio clienti.",
-   "sessions": [
-    {
-     "start": "2026-12-03T09:30:00+01:00",
-     "end": "2026-12-03T17:30:00+01:00"
-    }
-   ],
-   "note": "Chi segue da remoto ha la diretta fino alle 12:30.",
-   "url": "https://www.osservatori.net/convegno/omnichannel-customer-experience/omnichannel-customer-experience-convegno-osservatorio/"
-  },
-  {
-   "id": "ance-ragusa-ai-cantieri",
-   "title": "Strumenti AI per gare e procurement e per la sicurezza nei cantieri",
-   "org": "ANCE (sezione di Ragusa)",
-   "type": "webinar",
-   "category": "AI nei settori",
-   "remote": true,
-   "place": "Online (Zoom)",
-   "cost": "unknown",
-   "costLabel": "Costo non indicato",
-   "description": "Presentazione dei primi strumenti AI sviluppati dai gruppi di lavoro ANCE. Sono un chatbot per analizzare computi metrici e bandi di gara e un modulo che verifica in automatico la documentazione di sicurezza dei cantieri.",
-   "sessions": [
-    {
-     "start": "2026-12-03T09:30:00+01:00",
-     "end": "2026-12-03T11:00:00+01:00"
-    }
-   ],
-   "note": "È rivolto alle imprese associate ANCE. La pagina non indica un costo, ma dice che gli strumenti si possono provare gratuitamente.",
-   "url": "https://ragusa.ance.it/2026/11/18/news-373-2026-webinar-sugli-strumenti-ai-per-gare-e-procurement-e-per-la-sicurezza-nei-cantieri-giovedi-03-dicembre-2026/"
-  },
-  {
-   "id": "cs360-dato-ai-econocom",
-   "title": "Sicurezza e governo del dato nell'era dell'AI: dalla protezione alla creazione di valore",
-   "org": "Nextwork360 / Cyber Security 360 con Econocom",
-   "type": "webinar",
-   "category": "Regole, etica & sicurezza",
-   "remote": true,
-   "place": "Online",
-   "cost": "unknown",
-   "costLabel": "Costo non indicato",
-   "description": "Come proteggere e governare i dati aziendali quando entrano in gioco l'AI generativa e quella agentica, dal controllo degli accessi all'uso dei dati per l'analisi. Intervengono un ricercatore del Politecnico ed esperti di Econocom e Microsoft.",
-   "sessions": [
-    {
-     "start": "2026-12-03T12:00:00+01:00",
-     "end": "2026-12-03T13:00:00+01:00"
-    }
-   ],
-   "note": "La pagina chiede solo la registrazione e non scrive 'gratuito'.",
-   "url": "https://www.cybersecurity360.it/webinar/sicurezza-e-governo-del-dato-nellera-dellai-dalla-protezione-alla-creazione-di-valore/"
-  },
-  {
-   "id": "computing-wrapped-2026",
-   "title": "Computing Wrapped 2026: The Good, The Bad and The AI",
-   "org": "Computing (redazione) · Londra",
-   "type": "webinar",
-   "category": "Business & strategia",
-   "remote": true,
-   "place": "Online",
-   "cost": "free",
-   "costLabel": "Gratuito",
-   "description": "La redazione di Computing ripercorre in diretta le grandi notizie tech dell'anno, dall'economia dell'AI alla sovranità digitale alla cybersicurezza, e guarda al 2027 rispondendo alle domande del pubblico.",
-   "sessions": [
-    {
-     "start": "2026-12-03T14:00:00+01:00",
-     "end": "2026-12-03T15:00:00+01:00"
-    }
-   ],
-   "note": "La pagina indica 13:00-14:00 senza fuso orario. Si presume l'ora del Regno Unito (testata UK). Agli iscritti arriva la registrazione.",
-   "url": "https://www.computing.co.uk/event/2026/join-computing-wrapped-2026"
-  },
-  {
-   "id": "federpubblicita-aiact",
-   "title": "Pubblicità e intelligenza artificiale: gli obblighi di trasparenza dell'AI Act",
-   "org": "Federpubblicità Confesercenti",
-   "type": "webinar",
-   "category": "Regole, etica & sicurezza",
-   "remote": true,
-   "place": "Online (Zoom)",
-   "cost": "free",
-   "costLabel": "Gratuito",
-   "description": "Webinar per agenzie, professionisti e imprese della pubblicità sugli obblighi di trasparenza previsti dall'art. 50 dell'AI Act per i contenuti generati con l'AI.",
-   "sessions": [
-    {
-     "start": "2026-12-03T14:30:00+01:00",
-     "end": "2026-12-03T16:00:00+01:00"
-    }
-   ],
-   "note": "Annuncio pubblicato da Confesercenti Genova; link di iscrizione nell'articolo.",
-   "url": "https://genova.confesercenti.it/2026/11/15/federpubblicita-il-3-dicembre-un-webinar-gratuito-su-pubblicita-e-intelligenza-artificiale/"
-  },
-  {
-   "id": "alterna-ai-olympics",
-   "title": "AI Olympics: la performance del futuro si fa in squadra",
-   "org": "Alterna con Microsoft, Altea Federation e Nextwork360",
-   "type": "conf",
-   "category": "Business & strategia",
-   "remote": false,
-   "place": "Milano, Microsoft House, viale Pasubio 21",
-   "cost": "free",
-   "costLabel": "Gratuito",
-   "description": "Aziende italiane raccontano come hanno adottato l'AI, con un format a 'medaglie' votate dal pubblico in tempo reale. Sono previsti interventi di docenti del Politecnico, esempi di agenti AI e di integrazione con ERP e CRM.",
-   "sessions": [
-    {
-     "start": "2026-12-03T14:30:00+01:00",
-     "end": "2026-12-03T18:15:00+01:00"
-    }
-   ],
-   "note": "Iscrizione obbligatoria, posti limitati. Dopo le 18:15 c'è un cocktail di networking.",
-   "url": "https://content.alternanet.it/evento-ai-olympics-3-dicembre-2026"
-  },
-  {
-   "id": "t2i-bootcamp-ai",
-   "title": "Bootcamp · L'AI che serve davvero: dove applicarla e come creare valore",
-   "org": "t2i · con SheTech",
-   "type": "presenza",
-   "category": "Agenti & automazione",
-   "remote": false,
-   "place": "t2i, piazza delle Istituzioni 34/a, Treviso",
-   "cost": "free",
-   "costLabel": "Gratuito",
-   "description": "Pomeriggio intensivo di quattro ore su quali strumenti AI usare, contenuti, automazione dei processi con agenti, dati e governance.",
-   "sessions": [
-    {
-     "start": "2026-12-03T15:00:00+01:00",
-     "end": "2026-12-03T19:00:00+01:00"
-    }
-   ],
-   "note": "Posti limitati alla capienza della sala.",
-   "url": "https://www.t2i.it/cat-formazione/bootcamp-lai-che-serve-davvero-dove-applicarla-e-come-creare-valore-3-dicembre/"
-  },
-  {
-   "id": "foggia-ia",
-   "title": "Intelligenza artificiale in azienda: processi, automazione, agenti",
-   "org": "Punto Impresa Digitale · Camera di Commercio di Foggia",
-   "type": "presenza",
-   "category": "Agenti & automazione",
-   "remote": true,
-   "place": "Camera di Commercio, via Michele Protano 7, Foggia · anche su Zoom",
-   "cost": "free",
-   "costLabel": "Gratuito",
-   "description": "Tre workshop: integrare l'AI nei processi aziendali, automatizzare i flussi di lavoro, usare l'intelligenza artificiale agentica.",
-   "sessions": [
-    {
-     "start": "2026-12-03T15:30:00+01:00",
-     "end": "2026-12-03T17:30:00+01:00"
-    },
-    {
-     "start": "2026-12-10T15:30:00+01:00",
-     "end": "2026-12-10T17:30:00+01:00"
-    }
-   ],
-   "note": "Iscrizione obbligatoria con modulo online.",
-   "url": "https://www.puntoimpresadigitale.camcom.it/eventipid/intelligenza-artificiale-azienda-al-via-nuovo-ciclo-workshop-del-pid-foggia"
-  },
-  {
-   "id": "iep-bocconi-limiti-ia",
-   "title": "I limiti dell'intelligenza artificiale: dall'etica alle infrastrutture",
-   "org": "IEP Bocconi con EGEA",
-   "type": "conf",
-   "category": "Regole, etica & sicurezza",
-   "remote": false,
-   "place": "Milano, Libreria EGEA, viale Bligny 22",
-   "cost": "unknown",
-   "costLabel": "Costo non indicato",
-   "description": "Cesare Alemanni e Simona Tiribelli, moderati da Stefano Feltri, discutono i limiti fisici dell'AI (chip, data center, energia) e quanto contino davvero i principi etici fissati da chi la sviluppa.",
-   "sessions": [
-    {
-     "start": "2026-12-03T18:00:00+01:00",
-     "end": "2026-12-03T19:00:00+01:00"
-    }
-   ],
-   "note": "Ciclo 'L'intelligenza artificiale e il nuovo potere della tecnologia'. Iscrizione con modulo online; la pagina non indica un costo.",
-   "url": "https://iep.unibocconi.eu/i-limiti-dellintelligenza-artificiale-dalletica-alle-infrastrutture"
   },
   {
    "id": "neurips",
@@ -609,6 +71,26 @@
     "end": "2026-12-10"
    },
    "url": "https://neuronfeed.com/conferences?topic=AI"
+  },
+  {
+   "id": "ispor-ai-patients-caregivers-2026",
+   "title": "Bridging the Gap: Communicating AI's Role in Healthcare Research to Patients and Caregivers",
+   "org": "ISPOR · Online",
+   "type": "webinar",
+   "category": "AI nei settori",
+   "remote": true,
+   "place": "Online",
+   "cost": "free",
+   "costLabel": "Gratuito",
+   "description": "Tre voci tra associazioni di pazienti, ricerca HEOR e industria discutono come spiegare in modo chiaro e trasparente l'uso dell'AI nella ricerca sanitaria a pazienti e caregiver.",
+   "sessions": [
+    {
+     "start": "2026-12-08T16:00:00+01:00",
+     "end": "2026-12-08T17:00:00+01:00"
+    }
+   ],
+   "note": "Inizio ufficiale 10:00 EST / 16:00 CET. La durata non è indicata: la fine alle 17:00 è solo indicativa. Posti per i primi 1.000 iscritti; registrazione pubblicata dopo circa 2 giorni.",
+   "url": "https://www.ispor.org/conferences-education/calendar/event/2026/12/08/default-calendar/bridging-the-gap--communicating-artificial-intelligence-s-role-in-healthcare-research-to-patients-and-caregivers"
   },
   {
    "id": "aisummit-ny",
@@ -791,6 +273,66 @@
    "url": "https://it4lia-aifactory.eu/it/course/programma-ai-b-c-v-corso-data-management-e-intelligenza-artificiale/"
   },
   {
+   "id": "edi-confcommercio-marketing-ai-2026-12-10",
+   "title": "Data management e piano marketing con l'AI",
+   "org": "EDI Confcommercio · Online",
+   "type": "webinar",
+   "category": "Marketing & comunicazione",
+   "remote": true,
+   "place": "Online (piattaforma EDI Training)",
+   "cost": "free",
+   "costLabel": "Gratuito",
+   "description": "Come usare l'AI per impostare il piano marketing dell'anno: descrivere la propria attività, budget mese per mese, ricorrenze di settore e come accorgersi quando l'AI si inventa le risposte. Per non esperti.",
+   "sessions": [
+    {
+     "start": "2026-12-10T14:30:00+01:00",
+     "end": "2026-12-10T16:00:00+01:00"
+    }
+   ],
+   "note": "Relatore Pietro Bonomo (Marketing Hackers). Iscrizione su training.ediconfcommercio.it.",
+   "url": "https://www.confcommercioudine.it/webinar-edi-10-dicembre-2026-data-management-e-piano-marketing-con-lai/"
+  },
+  {
+   "id": "cciaa-rieti-viterbo-ai-ospitalita",
+   "title": "Ospitalità, ristorazione e botteghe: cosa può fare l'intelligenza artificiale già da domani",
+   "org": "Camera di Commercio Rieti-Viterbo · PID · Azienda Speciale Centro Italia",
+   "type": "webinar",
+   "category": "AI nei settori",
+   "remote": true,
+   "place": "Online (Zoom)",
+   "cost": "free",
+   "costLabel": "Gratuito",
+   "description": "Webinar pratico per hotel, ristoranti e piccoli negozi su usi immediati dell'AI, con attenzione anche alla sostenibilità.",
+   "sessions": [
+    {
+     "start": "2026-12-10T15:00:00+01:00",
+     "end": "2026-12-10T16:30:00+01:00"
+    }
+   ],
+   "note": "Dati presi dal comunicato ripreso dalla stampa locale; il link punta alla registrazione Zoom. Info: centroitalia@aziendacentroitalia.it.",
+   "url": "https://us02web.zoom.us/webinar/register/WN_aVp7BWk5Q1C0eVvbQPTPcg"
+  },
+  {
+   "id": "foggia-ia",
+   "title": "Intelligenza artificiale in azienda: processi, automazione, agenti",
+   "org": "Punto Impresa Digitale · Camera di Commercio di Foggia",
+   "type": "presenza",
+   "category": "Agenti & automazione",
+   "remote": true,
+   "place": "Camera di Commercio, via Michele Protano 7, Foggia · anche su Zoom",
+   "cost": "free",
+   "costLabel": "Gratuito",
+   "description": "Tre workshop: integrare l'AI nei processi aziendali, automatizzare i flussi di lavoro, usare l'intelligenza artificiale agentica.",
+   "sessions": [
+    {
+     "start": "2026-12-10T15:30:00+01:00",
+     "end": "2026-12-10T17:30:00+01:00"
+    }
+   ],
+   "note": "Iscrizione obbligatoria con modulo online.",
+   "url": "https://www.puntoimpresadigitale.camcom.it/eventipid/intelligenza-artificiale-azienda-al-via-nuovo-ciclo-workshop-del-pid-foggia"
+  },
+  {
    "id": "ording-to-acustica",
    "title": "Machine learning e AI nelle misure acustiche",
    "org": "Ordine degli Ingegneri della Provincia di Torino",
@@ -855,6 +397,66 @@
    "url": "https://it4lia-aifactory.eu/it/course/programma-ai-b-c-iv-courso-ai-adoption-e-produttivita-strumenti-casi-duso-e-change-management/"
   },
   {
+   "id": "uciim-scuola-ia-milano",
+   "title": "Scuola e Intelligenza Artificiale. Il futuro si costruisce insieme",
+   "org": "UCIIM Regione Lombardia",
+   "type": "conf",
+   "category": "Scuola & società",
+   "remote": false,
+   "place": "Milano, Istituto Orsoline di San Carlo, via Lanzone 53",
+   "cost": "free",
+   "costLabel": "Gratuito",
+   "description": "Convegno in cui istituzioni, docenti ed esperti discutono come introdurre l'AI nella scuola in modo consapevole.",
+   "sessions": [
+    {
+     "start": "2026-12-11T10:30:00+01:00",
+     "end": "2026-12-11T12:30:00+01:00"
+    }
+   ],
+   "note": "Iscrizione obbligatoria. Dati da VareseNews: non è stata trovata una pagina dell'organizzatore.",
+   "url": "https://www.varesenews.it/2026/11/scuola-e-intelligenza-artificiale-istituzioni-docenti-ed-esperti-a-confronto-a-milano-l11-dicembre/2742496/"
+  },
+  {
+   "id": "simef-digital-health-ai-3",
+   "title": "Digital Innovation in Healthcare: AI, Data and Emerging Technologies (3° webinar)",
+   "org": "SIMeF · Online",
+   "type": "webinar",
+   "category": "AI nei settori",
+   "remote": true,
+   "place": "Online",
+   "cost": "mixed",
+   "costLabel": "Gratis per soci SIMeF · non soci € 60 + IVA (ciclo di 3)",
+   "description": "Ultimo incontro, in inglese, di un ciclo su agenti AI per la statistica clinica, digital twin, dati sintetici e misure digitali degli esiti nei trial.",
+   "sessions": [
+    {
+     "start": "2026-12-14T15:00:00+01:00",
+     "end": "2026-12-14T16:00:00+01:00"
+    }
+   ],
+   "note": "La quota non soci copre i tre webinar del ciclo (due già svolti). Piattaforma non indicata.",
+   "url": "https://www.simef.it/events/webinar-series-on-digital-innovation-in-healthcare-ai-data-and-emerging-technologies-3/"
+  },
+  {
+   "id": "agid-academy-ia-istruttoria",
+   "title": "Intelligenza artificiale e istruttoria amministrativa",
+   "org": "AgID Academy · Online",
+   "type": "webinar",
+   "category": "Regole, etica & sicurezza",
+   "remote": true,
+   "place": "Online (Microsoft Teams)",
+   "cost": "unknown",
+   "costLabel": "Costo non indicato",
+   "description": "Quali attività dell'istruttoria amministrativa si possono affidare agli algoritmi, dove resta necessaria la valutazione umana e come garantire spiegabilità e garanzie procedurali.",
+   "sessions": [
+    {
+     "start": "2026-12-14T15:30:00+01:00",
+     "end": "2026-12-14T16:30:00+01:00"
+    }
+   ],
+   "note": "Iscrizione limitata a 1.000 partecipanti, con attestato e test finale. Il giorno stesso viene pubblicato un link per la visione libera. Il costo non è indicato.",
+   "url": "https://www.italiaonline.news/agid-gov-it-intelligenza-artificiale-e-istruttoria-amministrativa-nuovo-webinar-di-agid-academy-il-14-dicembre-j-stenta/"
+  },
+  {
    "id": "reedsmith-2027-ai-legal-regulatory-outlook",
    "title": "Global 2027 AI legal and regulatory outlook",
    "org": "Reed Smith · Online",
@@ -893,6 +495,25 @@
    "url": "https://www.assolombarda.it/governance/sezioni/engineering-services/appuntamenti/next-engineering-tecnologie-ai-ed-economia-circolare-nell2019ultimo-appuntamento-del-ciclo"
   },
   {
+   "id": "padova-dati",
+   "title": "Dati alla mano: AI, automazione e analisi dei dati per l'impresa",
+   "org": "Punto Impresa Digitale · Camera di Commercio di Padova",
+   "type": "webinar",
+   "category": "Business & strategia",
+   "remote": true,
+   "place": "Online",
+   "cost": "unknown",
+   "costLabel": "Costo non indicato",
+   "description": "Ultimi due incontri del ciclo: analisi dei dati e digitalizzazione (1 dicembre), casi concreti di automazione con l'AI (15 dicembre).",
+   "sessions": [
+    {
+     "start": "2026-12-15T12:00:00+01:00",
+     "end": "2026-12-15T13:00:00+01:00"
+    }
+   ],
+   "url": "https://www.puntoimpresadigitale.camcom.it/eventipid/dati-alla-mano-ai-automazione-strumenti-digitali-limpresa"
+  },
+  {
    "id": "torino-ama",
    "title": "Ask Me Anything: AI in azienda",
    "org": "Punto Impresa Digitale · Camera di Commercio di Torino · Torino Digital Days",
@@ -911,6 +532,26 @@
    ],
    "note": "Le domande si possono inviare in anticipo con il modulo indicato sulla pagina.",
    "url": "https://www.to.camcom.it/ask-me-ai-in-azienda-15-dicembre"
+  },
+  {
+   "id": "genai-zone-enterprise-context-layer",
+   "title": "Free Generative AI Webinar: Enterprise Context Layer",
+   "org": "Generative AI Zone · Online",
+   "type": "webinar",
+   "category": "Agenti & automazione",
+   "remote": true,
+   "place": "Online (Microsoft Teams)",
+   "cost": "free",
+   "costLabel": "Gratuito",
+   "description": "Come un livello di contesto aziendale collega conoscenza, sistemi e processi per rendere più pertinenti le risposte delle applicazioni di AI.",
+   "sessions": [
+    {
+     "start": "2026-12-15T12:30:00+01:00",
+     "end": "2026-12-15T13:30:00+01:00"
+    }
+   ],
+   "note": "Inizio ufficiale 11:30 UTC. La durata non è indicata: la fine alle 13:30 è solo indicativa. In inglese.",
+   "url": "https://createwith.com/event/free-generative-ai-webinar-enterprise-context-layer-dec-2026"
   },
   {
    "id": "emilia-genai",
@@ -987,6 +628,26 @@
    ],
    "note": "Biglietti su Eventbrite (non verificati); orario indicato nel link Eventbrite della pagina Assolombarda.",
    "url": "https://www.assolombarda.it/servizi/startup/informazioni/sios26-winter-torna-a-milano-il-16-dicembre"
+  },
+  {
+   "id": "pid-marche-crm-ia",
+   "title": "CRM, marketing automation e IA: customer experience integrata",
+   "org": "Punto Impresa Digitale · Camera di Commercio delle Marche",
+   "type": "webinar",
+   "category": "Marketing & comunicazione",
+   "remote": true,
+   "place": "Online (Google Meet)",
+   "cost": "free",
+   "costLabel": "Gratuito",
+   "description": "Come collegare social, sito ed email con CRM, automazione e AI per un'esperienza cliente coerente lungo tutto il percorso d'acquisto, con un caso dal turismo.",
+   "sessions": [
+    {
+     "start": "2026-12-17T11:00:00+01:00",
+     "end": "2026-12-17T12:00:00+01:00"
+    }
+   ],
+   "note": "Fa parte del ciclo 'AI Marketing Revolution'. Registrazione su Eventbrite, link Meet via email. Fine 'alle 12:00 circa'.",
+   "url": "https://www.marche.camcom.it/fai-crescere-la-tua-impresa/punto-impresa-digitale/webinar-crm-marketing-automation-e-ia-customer-experience-integrata-per-far-crescere-il-business"
   },
   {
    "id": "monza-comm",
@@ -1084,6 +745,26 @@
    "url": "https://dldnews.com/dld-munich-2027/"
   },
   {
+   "id": "gartner-2027-planning-ai-agents-analytics",
+   "title": "The 2027 Planning Guide: AI, Agents and Analytics Priorities",
+   "org": "Gartner · Online",
+   "type": "webinar",
+   "category": "Business & strategia",
+   "remote": true,
+   "place": "Online",
+   "cost": "unknown",
+   "costLabel": "Costo non indicato",
+   "description": "Gli analisti Gartner indicano come dare priorità agli investimenti 2027 in AI, agenti e analytics, con architetture modulari, governance e competenze per scalare.",
+   "sessions": [
+    {
+     "start": "2027-01-14T17:00:00+01:00",
+     "end": "2027-01-14T18:00:00+01:00"
+    }
+   ],
+   "note": "Orario ufficiale 11:00 EST, durata 1 ora. Pensato per profili tecnici data & analytics. La pagina non indica il costo.",
+   "url": "https://www.gartner.com/en/webinar/1055946/2034045-the-2027-planning-guide-ai-agents-and-analytics-priorities"
+  },
+  {
    "id": "iep-bocconi-ia-spazio",
    "title": "La prossima frontiera dell'intelligenza artificiale: lo spazio",
    "org": "IEP Bocconi con EGEA",
@@ -1091,8 +772,8 @@
    "category": "Ricerca",
    "remote": false,
    "place": "Milano, Libreria EGEA, viale Bligny 22",
-   "cost": "unknown",
-   "costLabel": "Costo non indicato",
+   "cost": "free",
+   "costLabel": "Gratuito",
    "description": "Simonetta Di Pippo (SDA Bocconi) discute l'idea di portare i data center dell'AI in orbita: costi, fattibilità, sostenibilità, rischi geopolitici e ruolo dell'Europa.",
    "sessions": [
     {
@@ -1100,7 +781,7 @@
      "end": "2027-01-14T19:00:00+01:00"
     }
    ],
-   "note": "Stesso ciclo IEP-EGEA del 3 dicembre. Iscrizione obbligatoria con modulo forms.unibocconi.it; costo non indicato.",
+   "note": "Stesso ciclo IEP-EGEA del 3 dicembre. Gratuito fino a esaurimento posti, iscrizione obbligatoria per ogni incontro.",
    "url": "https://iep.unibocconi.eu/la-prossima-frontiera-dellintelligenza-artificiale-lo-spazio"
   },
   {
@@ -1140,6 +821,46 @@
    ],
    "note": "Tema di confine: l'AI è citata tra le opportunità ma non ha una sessione dedicata e l'agenda è ancora in definizione. Si segue in presenza o in streaming, previa iscrizione.",
    "url": "https://www.osservatori.net/convegno/data-center/convegno-osservatorio-data-center/"
+  },
+  {
+   "id": "osservatori-agenda-digitale-2027",
+   "title": "Intelligenza Artificiale o Amministrazione Intelligente: quale futuro per la PA?",
+   "org": "Osservatorio Agenda Digitale · Politecnico di Milano",
+   "type": "conf",
+   "category": "AI nei settori",
+   "remote": true,
+   "place": "Milano, Aula de Carli, via Durando 10 · e in streaming",
+   "cost": "free",
+   "costLabel": "Gratuito",
+   "description": "Convegno di presentazione della ricerca dell'Osservatorio Agenda Digitale sul ruolo dell'AI nella trasformazione della pubblica amministrazione.",
+   "sessions": [
+    {
+     "start": "2027-01-26T09:30:00+01:00",
+     "end": "2027-01-26T13:00:00+01:00"
+    }
+   ],
+   "note": "Agenda ancora in definizione, l'orario può cambiare. Streaming con login. Atti e video on demand solo premium.",
+   "url": "https://www.osservatori.net/convegno/agenda-digitale/convegno-osservatorio-agenda-digitale/"
+  },
+  {
+   "id": "github-enterprise-ai-day-2027-milano",
+   "title": "GitHub Enterprise & AI Day 2027",
+   "org": "ASPItalia.com",
+   "type": "conf",
+   "category": "Sviluppo & ingegneria",
+   "remote": false,
+   "place": "Milano, Lodestar Conference Center, via Fabio Filzi 27",
+   "cost": "unknown",
+   "costLabel": "Costo non indicato",
+   "description": "Giornata tecnica su GitHub, Copilot e sviluppo software assistito dall'AI: agenti, modelli locali, governance dell'AI in azienda e GitHub Agentic Workflows.",
+   "sessions": [
+    {
+     "start": "2027-01-28T09:00:00+01:00",
+     "end": "2027-01-28T18:00:00+01:00"
+    }
+   ],
+   "note": "Registrazione aperta; la pagina non indica il prezzo.",
+   "url": "https://www.aspitalia.com/eventi/102/GitHub-Enterprise-Day-2027-Milano.aspx"
   }
  ]
 }
